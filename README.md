@@ -13,9 +13,8 @@ na FERI ter tehnika mehatronike.
 
 ## Izbrani projekti
 
-- **Avtomatski hranilnik za domače živali** — ESP8266, Arduino, Flutter in 3D tisk,
-- **Osebni portfolio** — HTML, CSS in JavaScript,
-- **ComfortFriends** — aplikacija za dnevne izzive, napredek in povezovanje prijateljev.
+- **ComfortFriends** — aplikacija za dnevne izzive, napredek in povezovanje prijateljev,
+- **Avtomatski hranilnik za domače živali** — ESP8266, Arduino, Flutter in 3D tisk.
 
 ## Tehnologije
 

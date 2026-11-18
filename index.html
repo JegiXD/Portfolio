@@ -4,23 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio Tilna Jägerja, študenta ITK VS in junior razvijalca.">
-    <meta name="theme-color" content="#0b0d0c">
+    <meta name="theme-color" content="#090909">
     <title>Tilen Jäger | Portfolio</title>
     <link rel="icon" href="Images/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
+    <div class="site-backdrop" aria-hidden="true"></div>
     <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
     <header class="site-header" id="top">
         <div class="container header-inner">
             <a class="logo" href="#home" aria-label="Tilen Jäger - domov">
                 <span class="logo-mark">TJ</span>
-                <span class="logo-text">PORTFOLIO</span>
+                <span class="logo-text">TILEN JÄGER<span class="logo-subtitle">PORTFOLIO / <span lang="ja">作品集</span></span></span>
             </a>
 
             <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">
@@ -45,8 +46,8 @@
         <section class="hero section" id="home">
             <div class="container hero-grid">
                 <div class="hero-content reveal">
-                    <p class="eyebrow"><span>01</span><span data-i18n="hero.kicker">Junior developer / študent ITK VS</span></p>
-                    <h1>Tilen <span>Jäger.</span></h1>
+                    <p class="eyebrow"><span data-i18n="hero.kicker">Junior developer / študent ITK VS</span></p>
+                    <h1>Tilen <span>Jäger<span class="hero-period">.</span></span></h1>
                     <p class="hero-lead" data-i18n="hero.lead">Razvijam spletne in programske rešitve ter povezujem znanje informatike z izkušnjami iz mehatronike.</p>
 
                     <div class="hero-actions">
@@ -62,25 +63,38 @@
                 </div>
 
                 <div class="portrait-block reveal">
-                    <div class="portrait-meta">
-                        <span>PROFILE_001</span>
-                        <span>SI / 2026</span>
-                    </div>
+                    <span class="portrait-dial" aria-hidden="true"></span>
                     <div class="portrait-frame">
-                        <img src="Images/profile.webp" alt="Tilen Jäger" width="1600" height="1000">
+                        <img src="Images/profile.webp" alt="Tilen Jäger" width="1067" height="1600" fetchpriority="high">
                     </div>
+                    <span class="portrait-kanji" lang="ja" aria-hidden="true">創造</span>
                     <div class="portrait-footer">
-                        <span class="status-dot"></span>
-                        <span data-i18n="hero.status">Odprt za študentske in junior priložnosti</span>
+                        <span class="portrait-status">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span data-i18n="hero.status">Odprt za študentske in junior priložnosti</span>
+                        </span>
+                        <span class="portrait-location" data-i18n="about.locationValue">Slovenija</span>
                     </div>
                 </div>
+
+                <a class="hero-feature" href="#comfort-friends">
+                    <span class="hero-feature-thumb">
+                        <img src="Images/projects/ComfortFriends_home.jpeg" alt="" width="1170" height="2387">
+                    </span>
+                    <span class="hero-feature-copy">
+                        <span class="hero-feature-label" data-i18n="hero.featureLabel">Izpostavljen projekt</span>
+                        <strong>ComfortFriends</strong>
+                        <span data-i18n="hero.featureDescription">Majhni dnevni izzivi s prijatelji.</span>
+                    </span>
+                    <span class="hero-feature-arrow" aria-hidden="true">↓</span>
+                </a>
             </div>
         </section>
 
         <section class="section" id="about">
             <div class="container split-layout">
                 <div class="section-heading reveal">
-                    <p class="eyebrow"><span>02</span><span data-i18n="about.label">O meni</span></p>
+                    <p class="eyebrow"><span data-i18n="about.label">O meni</span><span class="japanese-label" lang="ja" aria-hidden="true">自己紹介</span></p>
                     <h2 data-i18n="about.title">Tehnologija z uporabnim namenom.</h2>
                 </div>
 
@@ -110,33 +124,28 @@
         <section class="section" id="skills">
             <div class="container">
                 <div class="section-heading compact reveal">
-                    <p class="eyebrow"><span>03</span><span data-i18n="skills.label">Znanja</span></p>
+                    <p class="eyebrow"><span data-i18n="skills.label">Znanja</span><span class="japanese-label" lang="ja" aria-hidden="true">技術</span></p>
                     <h2 data-i18n="skills.title">Orodja, ki jih uporabljam.</h2>
                 </div>
 
                 <div class="skills-table">
                     <article class="skill-row reveal">
-                        <span class="skill-index">01</span>
                         <h3 data-i18n="skills.programming">Programiranje</h3>
-                        <p>C# / JavaScript / SQL / Python</p>
+                        <p>C# / JavaScript / TypeScript / SQL / Python</p>
                     </article>
                     <article class="skill-row reveal">
-                        <span class="skill-index">02</span>
                         <h3 data-i18n="skills.web">Spletni razvoj</h3>
                         <p>HTML / CSS / JavaScript / .NET</p>
                     </article>
                     <article class="skill-row reveal">
-                        <span class="skill-index">03</span>
                         <h3 data-i18n="skills.data">Podatki</h3>
                         <p>MySQL / SQL Server / podatkovne baze</p>
                     </article>
                     <article class="skill-row reveal">
-                        <span class="skill-index">04</span>
                         <h3 data-i18n="skills.tools">Orodja</h3>
                         <p>Git / GitHub / Docker / VS Code / Rider / WebStorm / IntelliJ IDEA</p>
                     </article>
                     <article class="skill-row reveal">
-                        <span class="skill-index">05</span>
                         <h3 data-i18n="skills.prototype">Prototipiranje</h3>
                         <p>ESP8266 / Arduino / Flutter / Dart / Tinkercad / 3D tisk</p>
                     </article>
@@ -147,7 +156,7 @@
         <section class="section" id="education">
             <div class="container split-layout">
                 <div class="section-heading reveal">
-                    <p class="eyebrow"><span>04</span><span data-i18n="education.label">Izobrazba</span></p>
+                    <p class="eyebrow"><span data-i18n="education.label">Izobrazba</span><span class="japanese-label" lang="ja" aria-hidden="true">学歴</span></p>
                     <h2 data-i18n="education.title">Od mehatronike do informatike.</h2>
                 </div>
 
@@ -178,102 +187,12 @@
         <section class="section projects-section" id="projects">
             <div class="container">
                 <div class="section-heading compact reveal">
-                    <p class="eyebrow"><span>05</span><span data-i18n="projects.label">Projekti</span></p>
+                    <p class="eyebrow"><span data-i18n="projects.label">Projekti</span><span class="japanese-label" lang="ja" aria-hidden="true">作品</span></p>
                     <h2 data-i18n="projects.title">Izbrano delo.</h2>
                     <p class="section-intro" data-i18n="projects.intro">Projekti, pri katerih sem povezal programiranje, načrtovanje in praktično izvedbo.</p>
                 </div>
 
-                <article class="project reveal">
-                    <div class="project-gallery" data-gallery>
-                        <div class="gallery-viewport">
-                            <div class="gallery-track">
-                                <figure class="gallery-slide">
-                                    <img src="Images/projects/pet-feeder-model.webp" alt="3D model avtomatskega hranilnika">
-                                    <figcaption data-i18n="project1.caption1">3D model ohišja</figcaption>
-                                </figure>
-                                <figure class="gallery-slide">
-                                    <img src="Images/projects/pet-feeder-electronics.webp" alt="Elektronske komponente avtomatskega hranilnika">
-                                    <figcaption data-i18n="project1.caption2">Elektronske komponente</figcaption>
-                                </figure>
-                                <figure class="gallery-slide">
-                                    <img src="Images/projects/pet-feeder-app.webp" alt="Mobilna aplikacija za upravljanje hranilnika">
-                                    <figcaption data-i18n="project1.caption3">Flutter aplikacija</figcaption>
-                                </figure>
-                            </div>
-                        </div>
-                        <div class="gallery-bar">
-                            <div class="gallery-dots" aria-label="Izbira slike"></div>
-                            <div class="gallery-buttons">
-                                <button class="gallery-button gallery-prev" type="button" aria-label="Prejšnja slika">←</button>
-                                <span class="gallery-count">01 / 03</span>
-                                <button class="gallery-button gallery-next" type="button" aria-label="Naslednja slika">→</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-copy">
-                        <div class="project-topline">
-                            <span>PROJECT_001</span>
-                            <span>2024</span>
-                        </div>
-                        <h3 data-i18n="project1.title">Avtomatski hranilnik za domače živali</h3>
-                        <p data-i18n="project1.description">Maturitetni projekt, ki omogoča ročno ali časovno nastavljeno hranjenje prek mobilne aplikacije. Sistem uporablja ESP8266, Wi-Fi komunikacijo, DC motor in 3D natisnjeno ohišje.</p>
-                        <ul class="tag-list" aria-label="Uporabljene tehnologije">
-                            <li>ESP8266</li>
-                            <li>Arduino / C++</li>
-                            <li>Flutter / Dart</li>
-                            <li>3D print</li>
-                        </ul>
-                        <a class="text-link" href="Files/2024_05_11_Avtomatizirani_hranilnik_za_domace_zivali_Tilen_Jager.pdf" target="_blank" rel="noopener noreferrer" data-i18n="project1.link">Odpri dokumentacijo ↗</a>
-                    </div>
-                </article>
-
-                <article class="project project-reverse reveal">
-                    <div class="project-gallery" data-gallery>
-                        <div class="gallery-viewport">
-                            <div class="gallery-track">
-                                <figure class="gallery-slide">
-                                    <img src="Images/projects/portfolio-home.webp" alt="Začetna stran portfolia">
-                                    <figcaption data-i18n="project2.caption1">Uvodna stran</figcaption>
-                                </figure>
-                                <figure class="gallery-slide">
-                                    <img src="Images/projects/portfolio-projects.webp" alt="Razdelek projektov v portfoliu">
-                                    <figcaption data-i18n="project2.caption2">Predstavitev projektov</figcaption>
-                                </figure>
-                                <figure class="gallery-slide">
-                                    <img src="Images/projects/portfolio-mobile.webp" alt="Mobilni prikaz portfolia">
-                                    <figcaption data-i18n="project2.caption3">Prilagojen mobilni prikaz</figcaption>
-                                </figure>
-                            </div>
-                        </div>
-                        <div class="gallery-bar">
-                            <div class="gallery-dots" aria-label="Izbira slike"></div>
-                            <div class="gallery-buttons">
-                                <button class="gallery-button gallery-prev" type="button" aria-label="Prejšnja slika">←</button>
-                                <span class="gallery-count">01 / 03</span>
-                                <button class="gallery-button gallery-next" type="button" aria-label="Naslednja slika">→</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-copy">
-                        <div class="project-topline">
-                            <span>PROJECT_002</span>
-                            <span>2026</span>
-                        </div>
-                        <h3 data-i18n="project2.title">Osebni portfolio</h3>
-                        <p data-i18n="project2.description">Minimalistična eno-stranska predstavitev z retro temnim videzom, dvojezično vsebino, odzivno postavitvijo, galerijami in nežnimi animacijami brez zunanjega JavaScript ogrodja.</p>
-                        <ul class="tag-list" aria-label="Uporabljene tehnologije">
-                            <li>HTML5</li>
-                            <li>CSS3</li>
-                            <li>JavaScript</li>
-                            <li>Responsive UI</li>
-                        </ul>
-                        <a class="text-link" href="https://github.com/JegiXD" target="_blank" rel="noopener noreferrer" data-i18n="project2.link">Odpri GitHub profil ↗</a>
-                    </div>
-                </article>
-
-                <article class="project reveal">
+                <article class="project reveal" id="comfort-friends">
                     <div class="project-gallery project-gallery-contain" data-gallery>
                         <div class="gallery-viewport">
                             <div class="gallery-track">
@@ -302,10 +221,7 @@
                     </div>
 
                     <div class="project-copy">
-                        <div class="project-topline">
-                            <span>PROJECT_003</span>
-                            <span>2026</span>
-                        </div>
+                        <time class="project-year" datetime="2026">2026</time>
                         <h3 data-i18n="project3.title">ComfortFriends</h3>
                         <p data-i18n="project3.description">Spletna aplikacija, ki spodbuja majhne vsakodnevne izzive, beleži napredek in povezuje prijatelje. Uporabniki opravljajo izzive, zbirajo točke ter spremljajo lestvico.</p>
                         <ul class="tag-list" aria-label="Uporabljene tehnologije">
@@ -317,13 +233,107 @@
                         <a class="text-link" href="https://comfort-friends-web.onrender.com" target="_blank" rel="noopener noreferrer" data-i18n="project3.link">Odpri aplikacijo ↗</a>
                     </div>
                 </article>
+
+                <article class="project project-reverse reveal">
+                    <div class="project-gallery" data-gallery>
+                        <div class="gallery-viewport">
+                            <div class="gallery-track">
+                                <figure class="gallery-slide">
+                                    <img src="Images/projects/pet-feeder-model.webp" alt="3D model avtomatskega hranilnika">
+                                    <figcaption data-i18n="project1.caption1">3D model ohišja</figcaption>
+                                </figure>
+                                <figure class="gallery-slide">
+                                    <img src="Images/projects/pet-feeder-electronics.webp" alt="Elektronske komponente avtomatskega hranilnika">
+                                    <figcaption data-i18n="project1.caption2">Elektronske komponente</figcaption>
+                                </figure>
+                                <figure class="gallery-slide">
+                                    <img src="Images/projects/pet-feeder-app.webp" alt="Mobilna aplikacija za upravljanje hranilnika">
+                                    <figcaption data-i18n="project1.caption3">Flutter aplikacija</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                        <div class="gallery-bar">
+                            <div class="gallery-dots" aria-label="Izbira slike"></div>
+                            <div class="gallery-buttons">
+                                <button class="gallery-button gallery-prev" type="button" aria-label="Prejšnja slika">←</button>
+                                <span class="gallery-count">01 / 03</span>
+                                <button class="gallery-button gallery-next" type="button" aria-label="Naslednja slika">→</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-copy">
+                        <time class="project-year" datetime="2024">2024</time>
+                        <h3 data-i18n="project1.title">Avtomatski hranilnik za domače živali</h3>
+                        <p data-i18n="project1.description">Maturitetni projekt, ki omogoča ročno ali časovno nastavljeno hranjenje prek mobilne aplikacije. Sistem uporablja ESP8266, Wi-Fi komunikacijo, DC motor in 3D natisnjeno ohišje.</p>
+                        <ul class="tag-list" aria-label="Uporabljene tehnologije">
+                            <li>ESP8266</li>
+                            <li>Arduino / C++</li>
+                            <li>Flutter / Dart</li>
+                            <li>3D print</li>
+                        </ul>
+                        <a class="text-link" href="Files/2024_05_11_Avtomatizirani_hranilnik_za_domace_zivali_Tilen_Jager.pdf" target="_blank" rel="noopener noreferrer" data-i18n="project1.link">Odpri dokumentacijo ↗</a>
+                    </div>
+                </article>
+
+                <article class="project reveal" id="vineyard">
+                    <div class="project-gallery project-gallery-widescreen" data-gallery>
+                        <div class="gallery-viewport">
+                            <div class="gallery-track">
+                                <figure class="gallery-slide">
+                                    <button class="gallery-preview" type="button" aria-labelledby="vineyard-menu-caption">
+                                        <img src="Images/projects/vineyard-main-menu.png" alt="Glavni meni igre VineLife pred vinogradom ob sončnem zahodu" width="1087" height="605" loading="lazy">
+                                    </button>
+                                    <figcaption id="vineyard-menu-caption" data-i18n="vineyard.menuCaption">Glavni meni razvojne različice</figcaption>
+                                </figure>
+                                <figure class="gallery-slide">
+                                    <button class="gallery-preview" type="button" aria-labelledby="vineyard-gameplay-caption">
+                                        <img src="Images/projects/vineyard-gameplay.png" alt="Prvoosebni pogled na vinograd z vedrom in vrstico z orodjem" width="1672" height="941" loading="lazy">
+                                    </button>
+                                    <figcaption id="vineyard-gameplay-caption" data-i18n="vineyard.gameplayCaption">Prvoosebno igranje v vinogradu</figcaption>
+                                </figure>
+                                <figure class="gallery-slide">
+                                    <button class="gallery-preview" type="button" aria-labelledby="vineyard-environment-caption">
+                                        <img src="Images/projects/vineyard-village-environment.png" alt="Vaška pot med vinogradom, stojnicami in liki" width="1672" height="941" loading="lazy">
+                                    </button>
+                                    <figcaption id="vineyard-environment-caption" data-i18n="vineyard.environmentCaption">Vaško okolje</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                        <div class="gallery-bar">
+                            <div class="gallery-dots" aria-label="Izbira slike"></div>
+                            <div class="gallery-buttons">
+                                <button class="gallery-button gallery-prev" type="button" aria-label="Prejšnja slika">←</button>
+                                <span class="gallery-count">01 / 03</span>
+                                <button class="gallery-button gallery-next" type="button" aria-label="Naslednja slika">→</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-copy">
+                        <span class="project-status" data-i18n="vineyard.badge">V razvoju</span>
+                        <h3>VineLife</h3>
+                        <p data-i18n="vineyard.description">VineLife je prvoosebna simulacija vinogradništva in vinarstva, ki nastaja v Unity 6 in C#. Igra je še v razvoju in še ni izdana.</p>
+                        <p data-i18n="vineyard.features">Zasnova vključuje pridelavo grozdja, izdelavo vina, nadgrajevanje opreme, trgovanje z liki in širjenje vinograda. Načrtovan je tudi večigralski način za največ štiri igralce.</p>
+                        <p data-i18n="vineyard.role">Skrbim za programiranje igranja in razvoj igralnih mehanik.</p>
+                        <ul class="tag-list" aria-label="Uporabljene tehnologije">
+                            <li>Unity 6</li>
+                            <li>C#</li>
+                            <li>Unity Physics</li>
+                            <li>Procedural Animations</li>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>GitHub Copilot</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </section>
 
         <section class="section contact-section" id="contact">
             <div class="container contact-panel reveal">
                 <div>
-                    <p class="eyebrow"><span>06</span><span data-i18n="contact.label">Kontakt</span></p>
+                    <p class="eyebrow"><span data-i18n="contact.label">Kontakt</span><span class="japanese-label" lang="ja" aria-hidden="true">連絡</span></p>
                     <h2 data-i18n="contact.title">Imaš projekt ali priložnost?</h2>
                     <p data-i18n="contact.text">Dosegljiv sem za študentsko delo, junior pozicije in sodelovanje pri zanimivih projektih.</p>
                 </div>
@@ -342,7 +352,6 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>© <span id="currentYear"></span> Tilen Jäger</p>
-            <p data-i18n="footer.text">Narejeno s HTML, CSS in JavaScript.</p>
             <a href="#home" data-i18n="footer.top">Na vrh ↑</a>
         </div>
     </footer>
