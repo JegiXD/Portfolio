@@ -3,24 +3,61 @@ document.documentElement.classList.add("js");
 // Translations
 const translations = {
     sl: {
+        "approach.prototypeLabel": "Prototipiranje in iterativni razvoj",
+        "approach.persistenceLabel": "Vztrajnost pri reševanju problemov",
+        "approach.learningLabel": "Radovednost in učenje",
+        "project3.contribution": "ComfortFriends sem sam zasnoval in izdelal od ideje in arhitekture do aplikacije, API-ja in baze SQLite. Vgradil sem zajem fotografij s kamero, prijavne seje in omejil dostop do skupinskih fotografij na člane.",
+        "approach.title": "Kako se lotim dela",
+        "approach.learning": "Rad raziskujem teme, ki me pritegnejo, in se ob njih učim.",
+        "approach.persistence": "Ko me problem pritegne, pri njem vztrajam, dokler rešitev ne deluje.",
+        "approach.prototype": "Idejo najprej preizkusim z zgodnjim prototipom. Če se pristop izkaže za obetavnega, ga razvijam naprej.",
+        "education.currentTitle": "Informatika in tehnologije komuniciranja",
+        "education.currentPlace": "Fakulteta za elektrotehniko, računalništvo in informatiko (FERI), Univerza v Mariboru",
+        "education.previousPlace": "Tehniški šolski center Maribor",
+        "education.present": "Danes",
+        "about.studyValue": "Informatika in tehnologije komuniciranja, FERI",
+        "skills.dataValue": "MySQL / SQL Server / SQLite / podatkovne baze",
+        "skills.prototypeValue": "ESP8266 / Arduino / Flutter / Dart / Tinkercad / 3D tisk",
+        "project1.printTag": "3D tisk",
+        "vineyard.animationTag": "Proceduralna animacija",
+        "hero.email": "E-pošta ↗",
+        "nav.homeLabel": "Tilen Jäger - domov",
+        "nav.label": "Glavna navigacija",
+        "hero.socialLabel": "Družbena omrežja",
+        "gallery.selectLabel": "Izbira slike",
+        "gallery.previousLabel": "Prejšnja slika",
+        "gallery.nextLabel": "Naslednja slika",
+        "project.technologiesLabel": "Uporabljene tehnologije",
+        "lightbox.close": "Zapri",
+        "project3.homeAlt": "Začetna stran aplikacije ComfortFriends",
+        "project3.challengeAlt": "Dnevni izziv v aplikaciji ComfortFriends",
+        "project3.leaderboardAlt": "Lestvica uporabnikov v aplikaciji ComfortFriends",
+        "project1.modelAlt": "3D model avtomatskega hranilnika",
+        "project1.electronicsAlt": "Elektronske komponente avtomatskega hranilnika",
+        "project1.appAlt": "Mobilna aplikacija za upravljanje hranilnika",
+        "vineyard.menuAlt": "Glavni meni igre VineLife pred vinogradom ob sončnem zahodu",
+        "vineyard.gameplayAlt": "Prvoosebni pogled na vinograd z vedrom in vrstico z orodjem",
+        "vineyard.environmentAlt": "Vaška pot med vinogradom, stojnicami in liki",
+        "menu.close": "Zapri meni",
+        "gallery.selectImage": "Izberi sliko",
         "menu.open": "Odpri meni",
         "nav.about": "O meni",
         "nav.skills": "Znanja",
         "nav.education": "Izobrazba",
         "nav.projects": "Projekti",
         "nav.contact": "Kontakt",
-        "hero.kicker": "Junior developer / študent ITK VS",
-        "hero.lead": "Razvijam spletne in programske rešitve ter povezujem znanje informatike z izkušnjami iz mehatronike.",
+        "hero.kicker": "Študent informatike · razvoj programske opreme",
+        "hero.lead": "Študiram informatiko na FERI. Iščem študentsko delo ali začetno vlogo na področju zalednega razvoja, spletnih aplikacij ali podatkovnih baz.",
         "hero.projects": "Poglej projekte",
-        "hero.cv": "Odpri CV ↗",
+        "hero.cv": "Odpri CV v angleščini (PDF) ↗",
         "hero.status": "Odprt za študentske in junior priložnosti",
         "hero.featureLabel": "Izpostavljen projekt",
-        "hero.featureDescription": "Majhni dnevni izzivi s prijatelji.",
+        "hero.featureDescription": "Dnevni izzivi, točke in lestvica prijateljev.",
         "about.label": "O meni",
-        "about.title": "Tehnologija z uporabnim namenom.",
+        "about.title": "Od mehatronike do razvoja programske opreme",
         "about.lead": "Sem študent programa Informatika in tehnologije komuniciranja na FERI ter tehnik mehatronike.",
-        "about.body1": "Zanimajo me backend sistemi, spletni razvoj in podatkovne baze. Pri delu mi je pomembno, da je rešitev pregledna, razumljiva in uporabna.",
-        "about.body2": "Znanje nadgrajujem s fakultetnimi in osebnimi projekti, kjer uporabljam programiranje, spletne tehnologije, elektroniko in prototipiranje.",
+        "about.body1": "Pri avtomatskem hranilniku sem povezal mobilno aplikacijo Flutter s krmilnikom ESP8266 prek Wi-Fi-ja.",
+        "about.body2": "Pri projektu VineLife razvijam igralne mehanike v C# in Unityju.",
         "about.locationLabel": "Lokacija",
         "about.locationValue": "Slovenija",
         "about.studyLabel": "Študij",
@@ -35,57 +72,95 @@ const translations = {
         "skills.prototype": "Prototipiranje",
         "education.label": "Izobrazba",
         "education.title": "Od mehatronike do informatike.",
-        "education.currentType": "Visokošolski študij",
+        "education.currentType": "Visokošolski strokovni študij prve stopnje",
         "education.currentText": "Programiranje, informacijski sistemi, uporabniški vmesniki, podatkovne baze in operacijski sistemi.",
         "education.previousType": "Srednješolsko izobraževanje",
         "education.previousTitle": "Tehnik mehatronike",
         "education.previousText": "Elektrotehnika, strojništvo, robotika, krmiljenje in izdelava praktičnih tehničnih rešitev.",
         "projects.label": "Projekti",
-        "projects.title": "Izbrano delo.",
-        "projects.intro": "Projekti, pri katerih sem povezal programiranje, načrtovanje in praktično izvedbo.",
+        "projects.title": "Izbrani projekti",
+        "projects.intro": "Spletna aplikacija, vgrajeni sistem in igra v razvoju.",
         "project1.caption1": "3D model ohišja",
         "project1.caption2": "Elektronske komponente",
         "project1.caption3": "Flutter aplikacija",
         "project1.title": "Avtomatski hranilnik za domače živali",
-        "project1.description": "Maturitetni projekt, ki omogoča ročno ali časovno nastavljeno hranjenje prek mobilne aplikacije. Sistem uporablja ESP8266, Wi-Fi komunikacijo, DC motor in 3D natisnjeno ohišje.",
+        "project1.description": "Hranilnik omogoča ročno ali časovno nastavljeno hranjenje prek lokalnega omrežja Wi-Fi. Za maturitetni projekt sem izdelal napravo z ESP8266, DC-motorjem in 3D-natisnjenim ohišjem ter povezal aplikacijo Flutter s krmilnikom prek Wi-Fi-ja.",
         "project1.link": "Odpri dokumentacijo ↗",
         "project3.caption1": "Uvodna stran aplikacije",
         "project3.caption2": "Dnevni izziv",
         "project3.caption3": "Lestvica uporabnikov",
         "project3.title": "ComfortFriends",
-        "project3.description": "Spletna aplikacija, ki spodbuja majhne vsakodnevne izzive, beleži napredek in povezuje prijatelje. Uporabniki opravljajo izzive, zbirajo točke ter spremljajo lestvico.",
-        "project3.link": "Odpri aplikacijo ↗",
+        "project3.description": "Aplikacija za dnevne izzive s prijatelji združuje fotografije kot dokazila, skupinski vir objav, točke in lestvico.",
+        "project3.link": "Odpri spletni predogled ↗",
         "vineyard.gameplayCaption": "Prvoosebno igranje v vinogradu",
         "vineyard.environmentCaption": "Vaško okolje",
         "vineyard.menuCaption": "Glavni meni razvojne različice",
         "vineyard.badge": "V razvoju",
-        "vineyard.description": "VineLife je prvoosebna simulacija vinogradništva in vinarstva, ki nastaja v Unity 6 in C#. Igra je še v razvoju in še ni izdana.",
-        "vineyard.features": "Zasnova vključuje pridelavo grozdja, izdelavo vina, nadgrajevanje opreme, trgovanje z liki in širjenje vinograda. Načrtovan je tudi večigralski način za največ štiri igralce.",
-        "vineyard.role": "Skrbim za programiranje igranja in razvoj igralnih mehanik.",
+        "vineyard.description": "Prvoosebna simulacija vinogradništva in vinarstva v razvoju.",
+        "vineyard.implemented": "Razvojna različica brez spletne povezave omogoča sajenje trt, trgatev, predelavo grozdja v vino in stekleničenje. Vključuje inventar, shranjevanje sveta in trgovanje z likom.",
+        "vineyard.planned": "V načrtu sta sodelovalni večigralski način za največ štiri igralce in napredovanje z razširjanjem posestva.",
+        "vineyard.role": "Programiram igralne mehanike v C# in Unityju. Pri razvoju uporabljam GitHub Copilot.",
         "contact.label": "Kontakt",
-        "contact.title": "Imaš projekt ali priložnost?",
-        "contact.text": "Dosegljiv sem za študentsko delo, junior pozicije in sodelovanje pri zanimivih projektih.",
+        "contact.title": "Kontakt za zaposlitvene priložnosti",
+        "contact.text": "Iščem študentsko delo ali začetno vlogo v razvoju programske opreme.",
         "footer.top": "Na vrh ↑"
     },
     en: {
+        "approach.prototypeLabel": "Prototyping and iterative development",
+        "approach.persistenceLabel": "Persistence in problem-solving",
+        "approach.learningLabel": "Curiosity and learning",
+        "project3.contribution": "I designed and built ComfortFriends end to end, from the concept and architecture to the app, API and SQLite database. I implemented camera capture, sign-in sessions and member-only access to group photos.",
+        "approach.title": "How I work",
+        "approach.learning": "I enjoy exploring topics that catch my interest and learning as I go.",
+        "approach.persistence": "When a problem interests me, I keep working on it until the solution works.",
+        "approach.prototype": "I test an idea with an early prototype first. If the approach looks promising, I develop it further.",
+        "education.currentTitle": "Informatics and Technologies of Communication",
+        "education.currentPlace": "Faculty of Electrical Engineering and Computer Science (FERI), University of Maribor",
+        "education.previousPlace": "Technical School Centre Maribor",
+        "education.present": "Present",
+        "about.studyValue": "Informatics and Technologies of Communication, FERI",
+        "skills.dataValue": "MySQL / SQL Server / SQLite / databases",
+        "skills.prototypeValue": "ESP8266 / Arduino / Flutter / Dart / Tinkercad / 3D printing",
+        "project1.printTag": "3D printing",
+        "vineyard.animationTag": "Procedural animation",
+        "hero.email": "Email ↗",
+        "nav.homeLabel": "Tilen Jäger - home",
+        "nav.label": "Main navigation",
+        "hero.socialLabel": "Social links",
+        "gallery.selectLabel": "Image selection",
+        "gallery.previousLabel": "Previous image",
+        "gallery.nextLabel": "Next image",
+        "project.technologiesLabel": "Technologies used",
+        "lightbox.close": "Close",
+        "project3.homeAlt": "ComfortFriends home screen",
+        "project3.challengeAlt": "A daily challenge in ComfortFriends",
+        "project3.leaderboardAlt": "ComfortFriends user leaderboard",
+        "project1.modelAlt": "3D model of the automatic feeder",
+        "project1.electronicsAlt": "Electronic components of the automatic feeder",
+        "project1.appAlt": "Mobile app for controlling the feeder",
+        "vineyard.menuAlt": "VineLife main menu with a vineyard at sunset",
+        "vineyard.gameplayAlt": "First-person vineyard view with a bucket and toolbar",
+        "vineyard.environmentAlt": "Village path with a vineyard, stalls and characters",
+        "menu.close": "Close menu",
+        "gallery.selectImage": "Select image",
         "menu.open": "Open menu",
         "nav.about": "About",
         "nav.skills": "Skills",
         "nav.education": "Education",
         "nav.projects": "Projects",
         "nav.contact": "Contact",
-        "hero.kicker": "Junior developer / ICT student",
-        "hero.lead": "I build web and software solutions while combining computer science with my previous experience in mechatronics.",
+        "hero.kicker": "Informatics student · software development",
+        "hero.lead": "I study informatics at FERI and am looking for student or junior roles in backend development, web applications, or databases.",
         "hero.projects": "View projects",
-        "hero.cv": "Open CV ↗",
+        "hero.cv": "Open English CV (PDF) ↗",
         "hero.status": "Open to student and junior opportunities",
         "hero.featureLabel": "Featured project",
-        "hero.featureDescription": "Small daily challenges with friends.",
+        "hero.featureDescription": "Daily challenges, points, and a leaderboard.",
         "about.label": "About",
-        "about.title": "Technology with a practical purpose.",
-        "about.lead": "I am an Informatics and Communication Technologies student at FERI with a background in mechatronics.",
-        "about.body1": "I am interested in backend systems, web development and databases. I value solutions that are clear, understandable and useful.",
-        "about.body2": "I improve my knowledge through university and personal projects involving programming, web technologies, electronics and prototyping.",
+        "about.title": "From mechatronics to software development",
+        "about.lead": "I am an Informatics and Technologies of Communication student at FERI with a background in mechatronics.",
+        "about.body1": "For my automatic pet feeder, I connected a Flutter mobile app to an ESP8266 controller over Wi-Fi.",
+        "about.body2": "On VineLife, I develop gameplay mechanics in C# and Unity.",
         "about.locationLabel": "Location",
         "about.locationValue": "Slovenia",
         "about.studyLabel": "Studies",
@@ -100,36 +175,37 @@ const translations = {
         "skills.prototype": "Prototyping",
         "education.label": "Education",
         "education.title": "From mechatronics to computing.",
-        "education.currentType": "Undergraduate studies",
+        "education.currentType": "First-cycle professional study programme",
         "education.currentText": "Programming, information systems, user interfaces, databases and operating systems.",
         "education.previousType": "Secondary education",
         "education.previousTitle": "Mechatronics technician",
         "education.previousText": "Electrical engineering, mechanical engineering, robotics, control systems and practical technical solutions.",
         "projects.label": "Projects",
-        "projects.title": "Selected work.",
-        "projects.intro": "Projects where I combined programming, planning and practical implementation.",
+        "projects.title": "Selected projects",
+        "projects.intro": "A web app, an embedded system, and a game in development.",
         "project1.caption1": "3D enclosure model",
         "project1.caption2": "Electronic components",
         "project1.caption3": "Flutter application",
         "project1.title": "Automatic pet feeder",
-        "project1.description": "A graduation project supporting manual and scheduled feeding through a mobile application. The system uses an ESP8266, Wi-Fi communication, a DC motor and a 3D-printed enclosure.",
+        "project1.description": "The feeder lets users feed pets manually or on a schedule over the local Wi-Fi network. For my graduation project, I built the device with an ESP8266, a DC motor and a 3D-printed enclosure, and connected a Flutter app to the controller over Wi-Fi.",
         "project1.link": "Open documentation ↗",
         "project3.caption1": "Application landing page",
         "project3.caption2": "Daily challenge",
         "project3.caption3": "User leaderboard",
         "project3.title": "ComfortFriends",
-        "project3.description": "A web application that encourages small daily challenges, tracks progress and connects friends. Users complete challenges, collect points and follow the leaderboard.",
-        "project3.link": "Open app ↗",
+        "project3.description": "A daily challenge app for friends with photo evidence, a group feed, points and a leaderboard.",
+        "project3.link": "Open web preview ↗",
         "vineyard.gameplayCaption": "First-person vineyard gameplay",
         "vineyard.environmentCaption": "Village environment",
         "vineyard.menuCaption": "Development build main menu",
         "vineyard.badge": "Work in Progress",
-        "vineyard.description": "VineLife is a first-person vineyard and winemaking simulation game being built with Unity 6 and C#. It is still in development and has not been released.",
-        "vineyard.features": "The game is designed around growing grapes, making wine, upgrading equipment, trading with NPCs, and expanding the vineyard. Multiplayer support for up to four players is planned.",
-        "vineyard.role": "I’m responsible for gameplay programming and developing the game mechanics.",
+        "vineyard.description": "A first-person vineyard and winemaking simulation in development.",
+        "vineyard.implemented": "The offline development build supports planting vines, harvesting grapes, making and bottling wine. It includes inventory, world saves and trading with an NPC.",
+        "vineyard.planned": "Co-op for up to four players and progression through estate expansion are planned.",
+        "vineyard.role": "I develop gameplay mechanics in C# and Unity, using GitHub Copilot as a coding aid.",
         "contact.label": "Contact",
-        "contact.title": "Have a project or opportunity?",
-        "contact.text": "I am available for student work, junior positions and collaboration on interesting projects.",
+        "contact.title": "Get in touch about a role",
+        "contact.text": "I’m available for student work and junior software development roles.",
         "footer.top": "Back to top ↑"
     }
 };
@@ -137,6 +213,8 @@ const translations = {
 // Shared page elements and current language
 const languageToggle = document.querySelector("#languageToggle");
 const menuToggle = document.querySelector("#menuToggle");
+const mobileNavigation = window.matchMedia("(max-width: 860px)");
+const menuLabel = menuToggle.querySelector(".sr-only");
 const mainNav = document.querySelector("#mainNav");
 const currentYear = document.querySelector("#currentYear");
 const scrollProgress = document.querySelector("#scrollProgress");
@@ -155,17 +233,23 @@ try {
     currentLanguage = "sl";
 }
 
-if (!translations[currentLanguage]) {
+if (currentLanguage !== "sl" && currentLanguage !== "en") {
     currentLanguage = "sl";
 }
 
-// Language controls
-function closeMenu() {
-    mainNav.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-    document.body.classList.remove("menu-open");
+function updateMenuLabel() {
+    const key = menuToggle.getAttribute("aria-expanded") === "true" ? "menu.close" : "menu.open";
+    menuLabel.textContent = translations[currentLanguage][key];
 }
 
+function setMenuOpen(open) {
+    mainNav.classList.toggle("open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    document.body.classList.toggle("menu-open", open);
+    updateMenuLabel();
+}
+
+// Language controls
 function setLanguage(language) {
     const shouldAnimate = currentLanguage !== language;
     if (shouldAnimate) {
@@ -176,17 +260,20 @@ function setLanguage(language) {
     document.documentElement.lang = language;
 
     document.querySelectorAll("[data-i18n]").forEach((element) => {
-        const key = element.dataset.i18n;
-        const value = translations[language][key];
-        if (value) {
-            element.textContent = value;
-        }
+        element.textContent = translations[language][element.dataset.i18n];
+    });
+
+    ["aria-label", "alt"].forEach((attribute) => {
+        const marker = "data-i18n-" + attribute;
+        document.querySelectorAll("[" + marker + "]").forEach((element) => {
+            element.setAttribute(attribute, translations[language][element.getAttribute(marker)]);
+        });
     });
 
     languageToggle.textContent = language === "sl" ? "EN" : "SL";
     languageToggle.setAttribute("aria-label", language === "sl" ? "Switch to English" : "Preklopi na slovenščino");
-    mainNav.setAttribute("aria-label", language === "sl" ? "Glavna navigacija" : "Main navigation");
-    lightboxClose.setAttribute("aria-label", language === "sl" ? "Zapri" : "Close");
+    languageToggle.lang = language === "sl" ? "en" : "sl";
+    updateMenuLabel();
 
     galleryControllers.forEach((controller) => controller.updateLanguage());
 
@@ -205,6 +292,7 @@ function setLanguage(language) {
 function initializeGallery(gallery) {
     const viewport = gallery.querySelector(".gallery-viewport");
     const slides = Array.from(gallery.querySelectorAll(".gallery-slide"));
+    const previews = slides.map((slide) => slide.querySelector(".gallery-preview"));
     const previousButton = gallery.querySelector(".gallery-prev");
     const nextButton = gallery.querySelector(".gallery-next");
     const dotsContainer = gallery.querySelector(".gallery-dots");
@@ -225,6 +313,7 @@ function initializeGallery(gallery) {
             lightboxImage.src = image.src;
             lightboxImage.alt = image.alt;
             lightboxCaption.textContent = caption.textContent;
+            previews[index].focus({ preventScroll: true });
             lightbox.showModal();
         });
 
@@ -236,6 +325,7 @@ function initializeGallery(gallery) {
             dot.classList.toggle("active", index === activeIndex);
             dot.setAttribute("aria-current", index === activeIndex ? "true" : "false");
         });
+        previews.forEach((preview, index) => { preview.tabIndex = index === activeIndex ? 0 : -1; });
         previousButton.disabled = activeIndex === 0;
         nextButton.disabled = activeIndex === slides.length - 1;
         count.textContent = `${String(activeIndex + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
@@ -251,12 +341,7 @@ function initializeGallery(gallery) {
     }
 
     function updateLanguage() {
-        const previousLabel = currentLanguage === "sl" ? "Prejšnja slika" : "Previous image";
-        const nextLabel = currentLanguage === "sl" ? "Naslednja slika" : "Next image";
-        const selectLabel = currentLanguage === "sl" ? "Izberi sliko" : "Select image";
-        previousButton.setAttribute("aria-label", previousLabel);
-        nextButton.setAttribute("aria-label", nextLabel);
-        dotsContainer.setAttribute("aria-label", currentLanguage === "sl" ? "Izbira slike" : "Image selection");
+        const selectLabel = translations[currentLanguage]["gallery.selectImage"];
         dots.forEach((dot, index) => dot.setAttribute("aria-label", `${selectLabel} ${index + 1}`));
     }
 
@@ -282,10 +367,13 @@ function initializeGallery(gallery) {
 
 // Navigation and portrait interactions
 menuToggle.addEventListener("click", () => {
-    const open = menuToggle.getAttribute("aria-expanded") === "true";
-    menuToggle.setAttribute("aria-expanded", String(!open));
-    mainNav.classList.toggle("open", !open);
-    document.body.classList.toggle("menu-open", !open);
+    setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+});
+
+mobileNavigation.addEventListener("change", (event) => {
+    if (!event.matches) {
+        setMenuOpen(false);
+    }
 });
 
 if (portraitBlock && portraitImage && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -306,7 +394,14 @@ if (portraitBlock && portraitImage && !window.matchMedia("(prefers-reduced-motio
 }
 
 mainNav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", closeMenu);
+    link.addEventListener("click", () => {
+        if (menuToggle.getAttribute("aria-expanded") === "true") {
+            const destination = document.querySelector(link.hash);
+            destination.tabIndex = -1;
+            destination.focus({ preventScroll: true });
+            setMenuOpen(false);
+        }
+    });
 });
 
 languageToggle.addEventListener("click", () => {
@@ -315,8 +410,9 @@ languageToggle.addEventListener("click", () => {
 
 // Keyboard and scroll interactions
 document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-        closeMenu();
+    if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true" && !lightbox.open) {
+        setMenuOpen(false);
+        menuToggle.focus();
     }
 });
 

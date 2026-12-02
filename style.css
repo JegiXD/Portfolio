@@ -1279,7 +1279,8 @@ h2 {
     }
 
     .main-nav.open {
-        max-height: 460px;
+        max-height: calc(100dvh - var(--header-height));
+        overflow-y: auto;
         border-color: var(--border-light);
         opacity: 1;
         pointer-events: auto;
